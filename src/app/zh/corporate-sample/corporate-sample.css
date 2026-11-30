@@ -1,0 +1,393 @@
+/* Corporate Sample Page — Centered & Responsive */
+
+.cs-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-cream, #faf8f4);
+  color: var(--color-text, #1a2a2a);
+}
+
+.cs-main {
+  flex: 1;
+  width: 100%;
+  padding: 104px 16px 56px;
+}
+
+.cs-container {
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+/* Intro Image */
+.cs-intro-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 32px;
+}
+
+.cs-intro-img {
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(13, 61, 61, 0.12);
+  background: #fff;
+}
+
+/* Form Card */
+.cs-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(26, 140, 126, 0.15);
+  box-shadow: 0 8px 30px rgba(13, 61, 61, 0.08);
+  padding: 28px 20px;
+}
+
+.cs-card-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cs-eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--color-teal-pale, #e0f5f1);
+  color: var(--color-teal, #1a8c7e);
+  margin-bottom: 12px;
+}
+
+.cs-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 3.2vw, 1.9rem);
+  font-weight: 700;
+  color: var(--color-teal-deep, #0d3d3d);
+  line-height: 1.35;
+  margin: 0;
+}
+
+/* Reminder Box */
+.cs-reminder {
+  margin-bottom: 28px;
+  border-radius: 12px;
+  border: 1px solid rgba(26, 140, 126, 0.28);
+  background: var(--color-teal-bg, #f5fcfa);
+  padding: 16px 18px;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--color-teal-deep, #0d3d3d);
+}
+
+.cs-reminder p {
+  margin: 0;
+}
+
+/* Form Layout */
+.cs-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.cs-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-teal-deep, #0d3d3d);
+  padding-bottom: 8px;
+  margin: 0 0 16px;
+  border-bottom: 1px solid #e8efed;
+}
+
+.cs-section-hint {
+  font-size: 0.8rem;
+  color: var(--color-text-muted, #5a7a72);
+  margin: -8px 0 14px;
+}
+
+.cs-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.cs-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.cs-span-full {
+  grid-column: 1 / -1;
+}
+
+.cs-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Form Controls */
+.cs-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text, #1a2a2a);
+  margin-bottom: 6px;
+}
+
+.cs-label-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.cs-label-row .cs-label {
+  margin-bottom: 0;
+}
+
+.cs-required {
+  color: var(--color-orange, #e8843a);
+}
+
+.cs-hint-inline {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--color-text-muted, #5a7a72);
+}
+
+.cs-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d6e2df;
+  background: #ffffff;
+  color: var(--color-text, #1a2a2a);
+  font-size: 0.925rem;
+  line-height: 1.5;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.cs-input:focus {
+  outline: none;
+  border-color: var(--color-teal, #1a8c7e);
+  box-shadow: 0 0 0 3px rgba(26, 140, 126, 0.16);
+}
+
+.cs-input-readonly {
+  background: var(--color-teal-bg, #f5fcfa);
+  color: var(--color-text-muted, #5a7a72);
+}
+
+.cs-check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-teal, #1a8c7e);
+  cursor: pointer;
+  user-select: none;
+}
+
+.cs-checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-teal, #1a8c7e);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Schedule Rows */
+.cs-schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cs-schedule-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 12px;
+  border: 1px solid #e8efed;
+  background: var(--color-warm-white, #fdfcfa);
+  padding: 12px 14px;
+}
+
+.cs-day-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-teal-deep, #0d3d3d);
+  min-width: 48px;
+}
+
+.cs-day-slots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  flex: 1;
+}
+
+.cs-slot-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.875rem;
+  color: var(--color-text, #1a2a2a);
+  cursor: pointer;
+  user-select: none;
+}
+
+.cs-other-input {
+  width: 100%;
+  min-width: 180px;
+  flex: 1;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #d6e2df;
+  background: #ffffff;
+  font-size: 0.875rem;
+  color: var(--color-text, #1a2a2a);
+}
+
+.cs-other-input:focus {
+  outline: none;
+  border-color: var(--color-teal, #1a8c7e);
+  box-shadow: 0 0 0 3px rgba(26, 140, 126, 0.16);
+}
+
+/* Error & Submit */
+.cs-error {
+  border-radius: 12px;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  padding: 12px 16px;
+  font-size: 0.875rem;
+  color: #b91c1c;
+}
+
+.cs-submit-wrap {
+  padding-top: 4px;
+}
+
+.cs-submit-btn {
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: none;
+  background: var(--color-teal, #1a8c7e);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(26, 140, 126, 0.25);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.cs-submit-btn:hover:not(:disabled) {
+  background: var(--color-teal-deep, #0d3d3d);
+  transform: translateY(-1px);
+}
+
+.cs-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Success State */
+.cs-success {
+  text-align: center;
+  padding: 36px 16px;
+}
+
+.cs-success-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: var(--color-teal-pale, #e0f5f1);
+  color: var(--color-teal, #1a8c7e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.cs-success-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-teal-deep, #0d3d3d);
+  margin: 0 0 8px;
+}
+
+.cs-success-desc {
+  font-size: 0.9rem;
+  color: var(--color-text-muted, #5a7a72);
+  max-width: 440px;
+  margin: 0 auto 24px;
+  line-height: 1.7;
+}
+
+.cs-reset-btn {
+  padding: 10px 24px;
+  border-radius: 999px;
+  border: none;
+  background: var(--color-teal, #1a8c7e);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cs-reset-btn:hover {
+  background: var(--color-teal-deep, #0d3d3d);
+}
+
+/* === Tablet & Desktop RWD === */
+@media (min-width: 640px) {
+  .cs-main {
+    padding: 116px 24px 64px;
+  }
+
+  .cs-card {
+    padding: 36px 40px;
+    border-radius: 24px;
+  }
+
+  .cs-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cs-schedule-row {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+  }
+
+  .cs-other-input {
+    width: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .cs-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
