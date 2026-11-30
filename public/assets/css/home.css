@@ -604,6 +604,23 @@ footer {
 
 .footer-social a:hover { opacity: 0.7; }
 
+.footer-company {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-text);
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+
+.footer-company a {
+  color: var(--color-teal);
+  text-decoration: none;
+}
+
+.footer-company a:hover {
+  text-decoration: underline;
+}
+
 .footer-copy {
   font-family: var(--font-body);
   font-size: 0.8rem;

@@ -225,6 +225,7 @@ export default function Page() {
         <form action="https://formspree.io/f/mzdwbqjg" method="POST" class="contact-form" style="max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
           <input type="text" name="name" placeholder="您的姓名" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;" />
           <input type="email" name="email" placeholder="您的 Email" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;" />
+          <input type="tel" name="phone" placeholder="您的電話號碼" required style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;" />
           <textarea name="message" placeholder="您的訊息" required rows="4" style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
           <button type="submit" class="btn-primary" style="background: #00747a; color: #fff; padding: 10px; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem;">送出</button>
         </form>
@@ -240,6 +241,10 @@ export default function Page() {
       <a target="_blank" href="https://www.facebook.com/Pingna.Day" rel="noopener noreferrer">Facebook</a>
       <a target="_blank" href="https://instagram.com/pingna.day" rel="noopener noreferrer">Instagram</a>
       <a target="_blank" href="https://www.threads.com/@pingna.day" rel="noopener noreferrer">Threads</a>
+    </div>
+    <div class="footer-company">
+      <div>坪常日股份有限公司 Pingna Day Co. Ltd.</div>
+      <div><a href="tel:+886226656068">+886 2-2665-6068</a></div>
     </div>
     <p class="footer-copy">&copy; 2026 坪常日。版權所有。</p>
   </footer>

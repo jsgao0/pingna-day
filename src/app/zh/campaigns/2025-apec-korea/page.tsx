@@ -173,6 +173,10 @@ export default function Page() {
       <a target="_blank" href="https://instagram.com/pingna.day" rel="noopener noreferrer" style="text-decoration:none;color:#00747a;">Instagram</a>
       <a target="_blank" href="https://www.threads.com/@pingna.day" rel="noopener noreferrer" style="text-decoration:none;color:#00747a;">Threads</a>
     </div>
+    <div class="footer-company" style="text-align:center; margin-bottom:10px; font-size:0.9rem; line-height:1.7;">
+      <div>坪常日股份有限公司 Pingna Day Co. Ltd.</div>
+      <div><a href="tel:+886226656068" style="text-decoration:none;color:#00747a;">+886 2-2665-6068</a></div>
+    </div>
     <p class="footer-copy" style="text-align:center; color:#718096;">&copy; 2026 坪常日。版權所有。</p>
   </footer>
 

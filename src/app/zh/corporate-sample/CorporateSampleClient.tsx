@@ -853,6 +853,12 @@ export default function CorporateSampleClient({
             Threads
           </a>
         </div>
+        <div className="footer-company">
+          <div>坪常日股份有限公司 Pingna Day Co. Ltd.</div>
+          <div>
+            <a href="tel:+886226656068">+886 2-2665-6068</a>
+          </div>
+        </div>
         <p className="footer-copy">{t.footerCopy}</p>
       </footer>
     </div>
