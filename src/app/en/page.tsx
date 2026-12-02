@@ -32,14 +32,56 @@ export default function Page() {
   </header>
 
   <main>
-    <!-- Hero -->
-    <section id="hero" class="hero">
+    <!-- Top Hero: Party & Occasion Promotion -->
+    <section id="hero" class="promo-hero">
+      <div class="promo-hero-inner">
+        <div class="promo-hero-image">
+          <img src="/assets/images/sparkling_tea_party_promotion.jpg" alt="Pingna Day Sparkling Tea — Ready to Chill and Share" />
+        </div>
+        <div class="promo-hero-copy">
+          <span class="section-label">Pop Open · Chill &amp; Share</span>
+          <h1>Elevate Every Gathering &amp; Hospitality Moment with Real Sparkling Tea</h1>
+          <p class="promo-hero-lead">
+            Crafted with Pinglin Wenshan Paochong tea and local Taiwanese citrus, Pingna Day Sparkling Tea is sugar-free, alcohol-free, and ready to serve anytime—from outdoor parties to refined dining tables.
+          </p>
+        </div>
+
+        <div class="promo-scenarios">
+          <div class="promo-scenario-card">
+            <h3>Outdoor Picnics &amp; Parties</h3>
+            <p>Chill in a cooler for instant refreshment—a crisp, zero-sugar alternative for picnics, camping, and celebrations.</p>
+          </div>
+          <div class="promo-scenario-card">
+            <h3>Dining &amp; Beverage Pairing</h3>
+            <p>Fine bubbles and natural floral-citrus notes cleanse the palate, making it an ideal zero-proof pairing for restaurants, cafés, and bistros.</p>
+          </div>
+          <div class="promo-scenario-card">
+            <h3>Corporate Meetings &amp; Events</h3>
+            <p>Sleek ready-to-drink cans rooted in Taiwanese tea heritage—perfect for client hospitality, conferences, and office breakrooms.</p>
+          </div>
+        </div>
+
+        <div class="promo-b2b-box">
+          <h2>Free Sample Tasting for F&amp;B &amp; Corporate Partners</h2>
+          <p>
+            Restaurants, hospitality venues, retailers, and corporate teams are welcome to request a complimentary 2-can sample set (Sparkling Paochong Tea + Sparkling Orange Scented Tea).
+          </p>
+          <div class="promo-actions">
+            <a href="/en/corporate-sample/" class="btn-primary">Request Free Sample (2-Can Set)</a>
+            <a href="#sparkling" class="btn-outline-teal">Explore Sparkling Tea</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2025 APEC Korea -->
+    <section id="apec" class="apec-section">
       <div class="hero-content">
-        <h1>
+        <h2>
           <span class="hero-brand">Pingna Day</span>
           <span class="hero-tagline" style="color: #00747a; font-weight: 700; margin-top: 8px;">Official Sponsor of 2025
             APEC Korea Taiwan Pavilion</span>
-        </h1>
+        </h2>
         <p class="hero-subtitle" style="font-size: 1.5rem; color: #333; margin-top: 10px;">Taiwanese Tea, Shining on the
           Global Stage</p>
       </div>
@@ -48,11 +90,7 @@ export default function Page() {
       </div>
       <div class="hero-buttons">
         <a href="/en/campaigns/2025-apec-korea" class="btn-primary" style="background: #00747a;">View APEC Live</a>
-        <a href="#sparkling" class="btn-primary btn-outline">Explore Sparkling Tea</a>
-      </div>
-      <div class="scroll-indicator">
-        <span>Scroll Down</span>
-        <div class="scroll-arrow"></div>
+        <a href="#sparkling" class="btn-outline-teal">Explore Sparkling Tea</a>
       </div>
     </section>
 

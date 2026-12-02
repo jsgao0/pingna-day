@@ -791,6 +791,172 @@ footer {
   padding: 0 24px;
 }
 
+/* --- Party Promotion Hero (Top Section) --- */
+.promo-hero {
+  position: relative;
+  padding: 108px 20px 72px;
+  background: linear-gradient(180deg, var(--color-teal-bg) 0%, #ffffff 100%);
+  text-align: center;
+}
+
+.promo-hero-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.promo-hero-image {
+  max-width: 880px;
+  margin: 0 auto 36px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 44px rgba(13, 61, 61, 0.14);
+}
+
+.promo-hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.promo-hero-copy {
+  max-width: 780px;
+  margin: 0 auto 32px;
+}
+
+.promo-hero-copy h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3.8vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-teal-deep);
+  margin: 12px 0 16px;
+  line-height: 1.35;
+}
+
+.promo-hero-lead {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+  margin: 0 auto;
+}
+
+.promo-scenarios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 920px;
+  margin: 0 auto 32px;
+  text-align: left;
+}
+
+.promo-scenario-card {
+  background: var(--color-warm-white);
+  border: 1px solid rgba(26, 140, 126, 0.14);
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: 0 4px 16px rgba(13, 61, 61, 0.05);
+}
+
+.promo-scenario-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-teal-deep);
+  margin: 0 0 8px;
+}
+
+.promo-scenario-card p {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.promo-b2b-box {
+  max-width: 820px;
+  margin: 0 auto;
+  background: var(--color-teal-pale);
+  border: 1px solid rgba(26, 140, 126, 0.25);
+  border-radius: 20px;
+  padding: 28px 24px;
+}
+
+.promo-b2b-box h2 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-teal-deep);
+  margin: 0 0 10px;
+}
+
+.promo-b2b-box p {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--color-text);
+  margin: 0 0 20px;
+}
+
+.promo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.btn-outline-teal {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 1.5px solid var(--color-teal);
+  color: var(--color-teal);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-xl);
+  letter-spacing: 0.05em;
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+}
+
+.btn-outline-teal:hover {
+  background: var(--color-teal);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.apec-section {
+  padding: 80px 20px;
+  background: linear-gradient(180deg, #ffffff 0%, var(--color-teal-bg) 100%);
+  text-align: center;
+}
+
+.apec-section .hero-content {
+  margin-bottom: 28px;
+}
+
+.apec-section .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+@media (max-width: 768px) {
+  .promo-hero {
+    padding: 96px 16px 56px;
+  }
+
+  .promo-scenarios {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .promo-b2b-box {
+    padding: 22px 18px;
+  }
+}
+
 /* --- APEC Hero Styles --- */
 .hero-campaign-image {
   margin: 0 auto 40px;

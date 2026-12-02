@@ -32,14 +32,56 @@ export default function Page() {
   </header>
 
   <main>
-    <!-- Hero -->
-    <section id="hero" class="hero">
+    <!-- Top Hero: Party & Occasion Promotion -->
+    <section id="hero" class="promo-hero">
+      <div class="promo-hero-inner">
+        <div class="promo-hero-image">
+          <img src="/assets/images/sparkling_tea_party_promotion.jpg" alt="好友集合，清涼就位｜坪常日氣泡茶派對開場" />
+        </div>
+        <div class="promo-hero-copy">
+          <span class="section-label">開罐暢快 · 清涼就位</span>
+          <h1>讓每一場相聚與款待，都有真茶氣泡的清爽陪伴</h1>
+          <p class="promo-hero-lead">
+            坪常日氣泡茶以新北坪林文山包種茶與在地柑橘為基底，無糖、無酒精、低熱量。開罐即飲的設計，無論戶外聚會或室內款待，都能輕鬆端出質感滿分的台灣茶香。
+          </p>
+        </div>
+
+        <div class="promo-scenarios">
+          <div class="promo-scenario-card">
+            <h3>戶外野餐 · 好友派對</h3>
+            <p>放入冰桶即刻沁涼，清爽氣泡取代高糖飲料，讓露營、草地野餐與派對聚會更輕盈暢快。</p>
+          </div>
+          <div class="promo-scenario-card">
+            <h3>餐飲佐餐 · 特色搭茶</h3>
+            <p>細緻氣泡與天然花果茶韻能平衡餐點油膩，適合作為餐廳、咖啡廳、居酒屋與私廚的無酒精佐餐飲品。</p>
+          </div>
+          <div class="promo-scenario-card">
+            <h3>企業會議 · 活動茶點</h3>
+            <p>體面大方的鋁罐包裝與在地品牌故事，是企業迎賓、內部會議、品牌活動與福委會下午茶的理想選擇。</p>
+          </div>
+        </div>
+
+        <div class="promo-b2b-box">
+          <h2>餐飲業者・企業用戶免費樣品試飲申請</h2>
+          <p>
+            歡迎餐飲門市、選品通路與各企業福委會／採購部門申請免費二入組樣品（包種氣泡茶＋橘香氣泡茶），實際體驗開罐即飲的真茶氣泡風味。
+          </p>
+          <div class="promo-actions">
+            <a href="/zh/corporate-sample/" class="btn-primary">申請免費樣品試飲（二入組）</a>
+            <a href="#sparkling" class="btn-outline-teal">探索氣泡茶產品</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2025 APEC Korea -->
+    <section id="apec" class="apec-section">
       <div class="hero-content">
-        <h1>
+        <h2>
           <span class="hero-brand">坪常日</span>
           <span class="hero-tagline" style="color: #00747a; font-weight: 700; margin-top: 8px;">榮登 2025 APEC Korea
             台灣館指定贊助</span>
-        </h1>
+        </h2>
         <p class="hero-subtitle" style="font-size: 1.5rem; color: #333; margin-top: 10px;">台灣茶香，閃耀國際舞台</p>
       </div>
       <div class="hero-campaign-image">
@@ -47,11 +89,7 @@ export default function Page() {
       </div>
       <div class="hero-buttons">
         <a href="/zh/campaigns/2025-apec-korea" class="btn-primary" style="background: #00747a;">觀看 APEC 現場直擊</a>
-        <a href="#sparkling" class="btn-primary btn-outline">探索氣泡茶</a>
-      </div>
-      <div class="scroll-indicator">
-        <span>向下探索</span>
-        <div class="scroll-arrow"></div>
+        <a href="#sparkling" class="btn-outline-teal">探索氣泡茶</a>
       </div>
     </section>
 
