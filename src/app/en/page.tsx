@@ -120,6 +120,20 @@ export default function Page() {
               <div class="product-tags">
                 <span>Floral</span><span>Honey-green</span><span>Sugar-free</span><span>Alcohol-free</span>
               </div>
+              <div class="purchase-links">
+                <a class="btn-purchase" href="https://shop.pingna-day.com/categories/%E5%8C%85%E7%A8%AE%E6%B0%A3%E6%B3%A1%E8%8C%B6"
+                  target="_blank" rel="noopener noreferrer">
+                  Official Store
+                </a>
+                <a class="btn-purchase-alt" href="https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14813200"
+                  target="_blank" rel="noopener noreferrer">
+                  momo
+                </a>
+                <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwNA%3D%3D"
+                  target="_blank" rel="noopener noreferrer">
+                  Wonderful Food
+                </a>
+              </div>
             </div>
           </div>
           <!-- Sparkling Orange -->
@@ -138,6 +152,20 @@ export default function Page() {
               </p>
               <div class="product-tags">
                 <span>Citrus</span><span>Sweet-tart</span><span>Sparkling</span><span>Local</span>
+              </div>
+              <div class="purchase-links">
+                <a class="btn-purchase" href="https://shop.pingna-day.com/categories/%E6%A9%98%E9%A6%99%E6%B0%A3%E6%B3%A1%E8%8C%B6"
+                  target="_blank" rel="noopener noreferrer">
+                  Official Store
+                </a>
+                <a class="btn-purchase-alt" href="https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14813200"
+                  target="_blank" rel="noopener noreferrer">
+                  momo
+                </a>
+                <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwNQ%3D%3D"
+                  target="_blank" rel="noopener noreferrer">
+                  Wonderful Food
+                </a>
               </div>
             </div>
           </div>
@@ -190,6 +218,16 @@ export default function Page() {
                 Dark green, strip-shaped leaves with an elegant floral aroma and a refreshing, smooth taste.
                 Honey-green liquor with jasmine, orchid, and gardenia notes.
               </p>
+              <div class="purchase-links">
+                <a class="btn-purchase" href="https://www.momoshop.com.tw/product/15369067"
+                  target="_blank" rel="noopener noreferrer">
+                  momo
+                </a>
+                <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwMg%3D%3D"
+                  target="_blank" rel="noopener noreferrer">
+                  Wonderful Food
+                </a>
+              </div>
             </div>
           </div>
           <!-- Honey Black Tea -->
@@ -205,6 +243,16 @@ export default function Page() {
                 A gift from nature — leafhopper-kissed tea leaves create a unique honeyed aroma. Floral, fruity,
                 and honeyed notes coexist in a radiant red liquor.
               </p>
+              <div class="purchase-links">
+                <a class="btn-purchase" href="https://www.momoshop.com.tw/product/15369067"
+                  target="_blank" rel="noopener noreferrer">
+                  momo
+                </a>
+                <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwMw%3D%3D"
+                  target="_blank" rel="noopener noreferrer">
+                  Wonderful Food
+                </a>
+              </div>
             </div>
           </div>
           <!-- Tea Candy -->
@@ -220,6 +268,16 @@ export default function Page() {
                 Ground Paochong tea powder blended with natural cane sugar. Preserves the tea's elegant flavor
                 with a smooth, melt-in-the-mouth richness. Perfect as a gift.
               </p>
+              <div class="purchase-links">
+                <a class="btn-purchase" href="https://shop.pingna-day.com/categories/%E8%8C%B6%E7%B3%96"
+                  target="_blank" rel="noopener noreferrer">
+                  Official Store
+                </a>
+                <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwOA%3D%3D"
+                  target="_blank" rel="noopener noreferrer">
+                  Wonderful Food
+                </a>
+              </div>
             </div>
           </div>
         </div>

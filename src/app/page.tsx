@@ -118,7 +118,11 @@ export default function Page() {
                 <span>花香</span><span>蜜綠</span><span>無糖</span><span>無酒精</span>
               </div>
               <div class="purchase-links">
-                <a class="btn-purchase" href="https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14813200"
+                <a class="btn-purchase" href="https://shop.pingna-day.com/categories/%E5%8C%85%E7%A8%AE%E6%B0%A3%E6%B3%A1%E8%8C%B6"
+                  target="_blank" rel="noopener noreferrer">
+                  官方網站
+                </a>
+                <a class="btn-purchase-alt" href="https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14813200"
                   target="_blank" rel="noopener noreferrer">
                   momo購物網
                 </a>
@@ -145,7 +149,11 @@ export default function Page() {
                 <span>柑橘</span><span>酸甜</span><span>氣泡</span><span>在地</span>
               </div>
               <div class="purchase-links">
-                <a class="btn-purchase" href="https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14813200"
+                <a class="btn-purchase" href="https://shop.pingna-day.com/categories/%E6%A9%98%E9%A6%99%E6%B0%A3%E6%B3%A1%E8%8C%B6"
+                  target="_blank" rel="noopener noreferrer">
+                  官方網站
+                </a>
+                <a class="btn-purchase-alt" href="https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14813200"
                   target="_blank" rel="noopener noreferrer">
                   momo購物網
                 </a>
@@ -202,6 +210,10 @@ export default function Page() {
                 外觀呈墨綠條索狀、香氣高雅似花香、滋味甘醇鮮活，水色呈蜜綠顯黃。以茉莉花、蘭花、梔子花等白色花香皆是常見的類型。
               </p>
               <div class="purchase-links">
+                <a class="btn-purchase" href="https://www.momoshop.com.tw/product/15369067"
+                  target="_blank" rel="noopener noreferrer">
+                  momo購物網
+                </a>
                 <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwMg%3D%3D"
                   target="_blank" rel="noopener noreferrer">
                   台灣好農
@@ -222,6 +234,10 @@ export default function Page() {
                 坪林春夏之交、小綠葉蟬著蜒後的天然香氣茶菁。攪拌與發酵的雙重作用，讓花、果蜜同時存在於茶湯中，蜜甜香氣馥郁。
               </p>
               <div class="purchase-links">
+                <a class="btn-purchase" href="https://www.momoshop.com.tw/product/15369067"
+                  target="_blank" rel="noopener noreferrer">
+                  momo購物網
+                </a>
                 <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwMw%3D%3D"
                   target="_blank" rel="noopener noreferrer">
                   台灣好農
@@ -242,6 +258,10 @@ export default function Page() {
                 以文山包種茶為基底，研磨茶粉搭配天然蔗糖。保留茶韻，增添入口即化的甘潤滋味，口感清爽不膩，適合作為伴手禮。
               </p>
               <div class="purchase-links">
+                <a class="btn-purchase" href="https://shop.pingna-day.com/categories/%E8%8C%B6%E7%B3%96"
+                  target="_blank" rel="noopener noreferrer">
+                  官方網站
+                </a>
                 <a class="btn-purchase-alt" href="https://www.wonderfulfood.com.tw/Product/UFJEMDIxOTEwMDAwOA%3D%3D"
                   target="_blank" rel="noopener noreferrer">
                   台灣好農
